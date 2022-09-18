@@ -15,9 +15,9 @@ choose the right one for your Python version and CPU architecture
 
 # Windows installation instructions
 
-Download Git for Windows [here](https://iplogger.org/2Dmj16) and install it.
+Download Git for Windows [here](https://git-for-windows.github.io/) and install it.
 
-Download Python 2 (latest 2.7.12) (32-bit: [here](https://iplogger.org/2Dmj16), 64-bit: [here](https://iplogger.org/2Dmj16)) and install it. When installing check that the python location gets appended to the PATH environment variable!
+Download Python 2 (latest 2.7.12) (32-bit: [here](https://www.python.org/ftp/python/2.7.12/python-2.7.12.msi), 64-bit: [here](https://www.python.org/ftp/python/2.7.12/python-2.7.12.amd64.msi)) and install it. When installing check that the python location gets appended to the PATH environment variable!
 
 Then download [pip](https://bootstrap.pypa.io/get-pip.py) (right click that link and choose "Save Link As"), and double click the file you downloaded, assuming you installed Python correctly.
 
